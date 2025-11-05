@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eduarda Torres - Desenvolvedora Web</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="#inicio">Início</a>
+            <a href="#sobre">Sobre mim</a>
+            <a href="#habilidades">Habilidades</a>
+            <a href="#contato">Contato</a>
+            <a href="#projetos">Projetos</a>
+        </nav>
+        <div class="header-right">
+            <span class="logo">Eduarda Torres</span>
+            <button class="theme-toggle" onclick="toggleTheme()">☾</button>
+        </div>
+    </header>
+
+    <section id="inicio" class="hero">
+        <div class="hero-image">
+            <img src="Eduarda Torres.png" alt="Eduarda Torres">
+        </div>
+        <div class="hero-content">
+            <p>Olá, eu sou a</p>
+            <h1>Eduarda<br>Torres</h1>
+            <div class="hero-divider"></div>
+            <h2>Desenvolvedora web</h2>
+            <a class="cta-button" href="Currículo.pdf">Currículo</a>
+        </div>
+    </section>
+
+    <section id="sobre" class="sobre-mim">
+        <div class="sobre-container">
+            <div class="sobre-content">
+                <h2>Sobre mim</h2>
+                <p class="subtitle">desenvolvedora web</p>
+                <p>Sou uma pessoa motivada e com grande disposição para aprender, com o objetivo de desenvolver competências técnicas e práticas que me permitam atuar de forma eficiente e contribuir positivamente em minha área de atuação. Tenho disposição em aprender novas tecnologias e me adaptar a ambientes dinâmicos, sempre buscando o desenvolvimento contínuo e a excelência profissional.</p>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <h3>📧 Email</h3>
+                        <p>eduardatorresfernandes@gmail.com</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>📱 Telefone</h3>
+                        <p>(31) 99939-6006</p>
+                    </div>
+                </div>
+
+                <div class="education-card">
+                    <h3>Curso técnico em Informática</h3>
+                    <p>Colégio Cotemig - Barreiro</p>
+                    <p>Previsão Formação - Dezembro 2026</p>
+                    <a href="#">Em andamento...</a>
+                </div>
+                <div class="education-card">
+                    <h3>Ensino Fundamental e Primeiro ano Ensino Médio</h3>
+                    <p>2013 a 2024 - SEB Unimaster Unidade PRÉ-ENEM</p>
+                    <a href="#">Concluído</a>
+                </div>
+            </div>
+            <div class="sobre-image">
+                <img src="Eduarda Torres.png" alt="Eduarda Torres">
+            </div>
+        </div>
+    </section>
+
+    <section id="habilidades" class="habilidades">
+        <h2>Habilidades</h2>
+        <div class="skills-grid">
+            <div class="skill-card">Html</div>
+            <div class="skill-card">Css</div>
+            <div class="skill-card">MySQL</div>
+            <div class="skill-card">Organização</div>
+            <div class="skill-card">Comprometimento</div>
+            <div class="skill-card">Disponibilidade</div>
+            <div class="skill-card">Gosto de aprender</div>
+            <div class="skill-card">Criativa</div>
+            <div class="skill-card">Trabalho em grupo</div>
+            <div class="skill-card">Java Script</div>
+            <div class="skill-card">Busca de conhecimento e experiência</div>
+            <div class="skill-card">Empenho</div>
+        </div>
+    </section>
+
+    <section id="projetos" class="projetos">
+        <h2>& projetos</h2>
+        <div class="projects-container">
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); display: flex; align-items: center; justify-content: center; color: white; font-size: 2rem; font-weight: bold;">
+                        TITANTE
+                        <div class="project-link" style="color: #000;" onclick="abrirModal()">↗</div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); display: flex; align-items: center; justify-content: center; color: white; font-size: 2rem; font-weight: bold;">
+                        Clynn
+                        <div class="project-link" style="color: #000;" onclick="abrirModal()">↗</div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); display: flex; align-items: center; justify-content: center; color: white; font-size: 2rem; font-weight: bold;">
+                        Belara
+                        <div class="project-link" style="color: #000;" onclick="abrirModal()">↗</div>
+                    </div>
+                </div>
+            </div>
+            <a href="https://github.com/Eduarda-Torres" class="github-button">GitHub ↗</a>
+        </div>
+        <div id="meuModal" class="modal">
+        <div id="modal-item">
+            <p id="titulo"></p>
+            <p id="titulo">Acesse o link no GitHub no perfil:</p>
+            <a href="https://github.com/Eduarda-Torres" class="github-button">GitHub ↗</a>
+            <button class="fechar" onclick="fecharModal()">FECHAR</button>
+        </div>
+    </section>
+
+    <section id="contato" class="contato">
+        <h2>Entre em contato</h2>
+        <div class="contact-container">
+            <div class="contact-form">
+                <h3>Envie uma mensagem</h3>
+                <form onsubmit="handleSubmit(event)">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Nome:</label>
+                            <input type="text" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Email:</label>
+                            <input type="email" required>
+                        </div>
+                    </div> 
+                <div class="form-group">
+                    <label for="telefone">Telefone:</label>
+                    <input type="text" id="celular" maxlength="15" required oninput="celularF()">
+                </div>
+                    <div class="form-group">
+                        <label>Mensagem:</label>
+                        <textarea required></textarea>
+                    </div>
+                </form>
+               
+            </div>
+            <div class="contact-info-box">
+                <h3>Informações de contato:</h3>
+                <div class="contact-item">
+                    <h4>📧 Email</h4>
+                    <p>eduardatorresfernandes@gmail.com</p>
+                </div>
+                <div class="contact-item">
+                    <h4>📱 Telefone</h4>
+                    <p>(31) 99939-6006</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© Eduarda Torres Fernandes / 2025. Entre em contato</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
